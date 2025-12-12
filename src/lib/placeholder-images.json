@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "module-1",
+      "description": "Abstract shapes and gradients",
+      "imageUrl": "https://images.unsplash.com/photo-1635776062360-af423602aff3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGdyYWRpZW50fGVufDB8fHx8MTc2NTQ4Njk5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract gradient"
+    },
+    {
+      "id": "module-2",
+      "description": "Geometric patterns",
+      "imageUrl": "https://images.unsplash.com/photo-1491895200222-0fc4a4c35e18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnZW9tZXRyaWMlMjBwYXR0ZXJuc3xlbnwwfHx8fDE3NjU1MDM1MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "geometric patterns"
+    },
+    {
+      "id": "module-3",
+      "description": "Cosmic nebula background",
+      "imageUrl": "https://images.unsplash.com/photo-1681673819004-695da4fa9328?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3NtaWMlMjBuZWJ1bGF8ZW58MHx8fHwxNzY1NDQzOTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cosmic nebula"
+    },
+    {
+      "id": "module-4",
+      "description": "Minimalist architecture",
+      "imageUrl": "https://images.unsplash.com/photo-1543067361-9bf996edf6ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtaW5pbWFsaXN0JTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc2NTQ2ODgwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist architecture"
+    },
+    {
+      "id": "module-5",
+      "description": "Digital data streams",
+      "imageUrl": "https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkaWdpdGFsJTIwZGF0YXxlbnwwfHx8fDE3NjU1MDM1MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital data"
+    }
+  ]
 }
