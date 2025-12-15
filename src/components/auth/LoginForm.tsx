@@ -60,7 +60,7 @@ export function LoginForm() {
     <div className="space-y-6">
       <div className="text-center">
         <h2 className="text-2xl font-bold tracking-tight text-foreground">Bem-vindo(a) de volta!</h2>
-        <p className="text-muted-foreground">Acesse sua conta para continuar.</p>
+        <p className="text-muted-foreground">Faça login para acessar o MÉTODO SONO MILITAR.</p>
       </div>
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
