@@ -1,13 +1,11 @@
 'use client';
 
-import { useState } from 'react';
-import { Moon, CheckSquare, Gift, MessageSquare, Settings } from 'lucide-react';
+import { Moon, Gift, MessageSquare, Settings } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 const navItems = [
   { href: '/dashboard', label: 'Principal', icon: Moon },
-  { href: '#', label: 'Concluídos', icon: CheckSquare },
   { href: '#', label: 'Bônus', icon: Gift },
   { href: '#', label: 'Comunidade', icon: MessageSquare },
   { href: '#', label: 'Configurações', icon: Settings },
