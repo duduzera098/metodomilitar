@@ -99,7 +99,7 @@ export function LoginForm() {
       <p className="text-center text-sm text-muted-foreground">
         Não tem uma conta?{" "}
         <Link href="/register" className="font-semibold text-primary hover:underline">
-          Cadastre-se
+          Crie uma agora
         </Link>
       </p>
     </div>
