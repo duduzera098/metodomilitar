@@ -1,21 +1,38 @@
+"use client";
+
+import { useState, useEffect } from "react";
+import { useAuth } from "@/hooks/useAuth";
 import { DashboardHeader } from "@/components/dashboard/DashboardHeader";
 import { ModuleCard } from "@/components/dashboard/ModuleCard";
 import { modules } from "@/lib/data";
-import type { Metadata } from 'next';
-
-export const metadata: Metadata = {
-  title: 'Dashboard | Método Sono Militar',
-  description: 'Sua área de membros exclusiva.',
-};
 
 export default function DashboardPage() {
+  const { user } = useAuth();
+  const [greeting, setGreeting] = useState("");
+  const [userName, setUserName] = useState("");
+
+  useEffect(() => {
+    const currentHour = new Date().getHours();
+    if (currentHour < 12) {
+      setGreeting("Bom dia");
+    } else if (currentHour < 18) {
+      setGreeting("Boa tarde");
+    } else {
+      setGreeting("Boa noite");
+    }
+
+    if (user?.email) {
+      setUserName(user.email.split('@')[0]);
+    }
+  }, [user]);
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <DashboardHeader />
       <main className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
         <div className="mb-16 text-center">
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl font-headline">
-            Seu Portal para o Conhecimento
+            {greeting && userName ? `${greeting}, ${userName}` : "Seu Portal para o Conhecimento"}
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-xl text-muted-foreground">
             Bem-vindo(a) de volta ao Método Sono Militar. Explore nossas aulas.
