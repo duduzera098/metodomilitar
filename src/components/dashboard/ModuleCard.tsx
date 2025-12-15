@@ -30,7 +30,6 @@ export function ModuleCard({ module }: ModuleCardProps) {
 
       <CardContent className="relative z-10 mt-auto flex flex-col justify-end p-6 text-white space-y-4">
         <div>
-          <p className="font-semibold text-primary text-sm">{module.subtitle}</p>
           <h3 className="font-headline text-3xl font-bold leading-tight">{module.title}</h3>
         </div>
         <p className="flex-grow text-base font-light text-foreground/70">{module.description}</p>
