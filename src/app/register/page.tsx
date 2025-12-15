@@ -3,8 +3,8 @@ import { RegisterForm } from "@/components/auth/RegisterForm";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Cadastro | Nexus Membership',
-  description: 'Crie sua conta na plataforma Nexus Membership.',
+  title: 'Cadastro | Método Sono Militar',
+  description: 'Crie sua conta na plataforma Método Sono Militar.',
 };
 
 

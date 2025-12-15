@@ -3,8 +3,8 @@ import { LoginForm } from "@/components/auth/LoginForm";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Login | Nexus Membership',
-  description: 'Acesse sua conta na plataforma Nexus Membership.',
+  title: 'Login | Método Sono Militar',
+  description: 'Acesse sua conta na plataforma Método Sono Militar.',
 };
 
 export default function LoginPage() {

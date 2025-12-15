@@ -4,7 +4,7 @@ import { modules } from "@/lib/data";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Dashboard | Nexus Membership',
+  title: 'Dashboard | Método Sono Militar',
   description: 'Sua área de membros exclusiva.',
 };
 
@@ -30,7 +30,7 @@ export default function DashboardPage() {
       </main>
       <footer className="py-12">
         <div className="text-center text-muted-foreground">
-          © {new Date().getFullYear()} Nexus Membership. Todos os direitos reservados.
+          © {new Date().getFullYear()} Método Sono Militar. Todos os direitos reservados.
         </div>
       </footer>
     </div>

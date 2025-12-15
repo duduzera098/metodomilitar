@@ -4,7 +4,7 @@ import { Toaster } from '@/components/ui/toaster';
 import { AuthProvider } from '@/context/AuthProvider';
 
 export const metadata: Metadata = {
-  title: 'Nexus Membership',
+  title: 'Método Sono Militar',
   description: 'Exclusive membership area by Nexus.',
 };
 
