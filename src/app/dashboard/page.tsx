@@ -31,17 +31,17 @@ export default function DashboardPage() {
       <DashboardHeader />
       <main className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
         <div className="mb-12 text-center">
-          <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl font-headline">
+          <h1 className="text-xl font-extrabold tracking-tight sm:text-2xl lg:text-3xl font-headline">
             {greeting && userName ? `${greeting}, ${userName}` : "Seu Portal para o Conhecimento"}
           </h1>
-          <p className="mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
+          <p className="mx-auto mt-3 max-w-2xl text-md text-muted-foreground">
             Bem-vindo(a) de volta ao Método Sono Militar. Explore nossas aulas.
           </p>
         </div>
 
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 xl:gap-12">
-          {modules.map((module) => (
-            <ModuleCard key={module.id} module={module} />
+          {modules.map((module, index) => (
+            <ModuleCard key={module.id} module={module} index={index} />
           ))}
         </div>
       </main>
