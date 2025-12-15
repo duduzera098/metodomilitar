@@ -18,7 +18,7 @@ export default function DashboardPage() {
             Seu Portal para o Conhecimento
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-xl text-muted-foreground">
-            Explore nossos módulos exclusivos e acelere sua jornada de aprendizado.
+            Bem-vindo(a) de volta ao Método Sono Militar. Explore nossas aulas.
           </p>
         </div>
 
