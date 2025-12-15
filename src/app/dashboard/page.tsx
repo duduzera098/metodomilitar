@@ -5,6 +5,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { DashboardHeader } from "@/components/dashboard/DashboardHeader";
 import { ModuleCard } from "@/components/dashboard/ModuleCard";
 import { modules } from "@/lib/data";
+import { BottomNavbar } from "@/components/dashboard/BottomNavbar";
 
 export default function DashboardPage() {
   const { user } = useAuth();
@@ -29,7 +30,7 @@ export default function DashboardPage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <DashboardHeader />
-      <main className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
+      <main className="container mx-auto px-4 py-12 sm:px-6 lg:px-8 pb-20">
         <div className="mb-12 text-center">
           <h1 className="text-xl font-extrabold tracking-tight sm:text-2xl lg:text-3xl font-headline">
             {greeting && userName ? `${greeting}, ${userName}` : "Seu Portal para o Conhecimento"}
@@ -45,11 +46,12 @@ export default function DashboardPage() {
           ))}
         </div>
       </main>
-      <footer className="py-12">
+      <footer className="py-12 pb-24 md:pb-12">
         <div className="text-center text-muted-foreground">
           © {new Date().getFullYear()} Método Sono Militar. Todos os direitos reservados.
         </div>
       </footer>
+      <BottomNavbar />
     </div>
   );
 }
