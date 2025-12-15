@@ -32,7 +32,6 @@ export function ModuleCard({ module }: ModuleCardProps) {
         <div>
           <h3 className="font-headline text-3xl font-bold leading-tight">{module.title}</h3>
         </div>
-        <p className="flex-grow text-base font-light text-foreground/70">{module.description}</p>
         <Button className="mt-4 w-full bg-primary py-6 text-lg font-bold text-primary-foreground transition-all hover:bg-primary/90 group-hover:scale-105">
           Acessar Módulo
           <ArrowRight className="ml-2 h-5 w-5" />
