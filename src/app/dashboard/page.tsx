@@ -30,11 +30,11 @@ export default function DashboardPage() {
     <div className="min-h-screen bg-background text-foreground">
       <DashboardHeader />
       <main className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mb-16 text-center">
-          <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl font-headline">
+        <div className="mb-12 text-center">
+          <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl font-headline">
             {greeting && userName ? `${greeting}, ${userName}` : "Seu Portal para o Conhecimento"}
           </h1>
-          <p className="mx-auto mt-4 max-w-2xl text-xl text-muted-foreground">
+          <p className="mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
             Bem-vindo(a) de volta ao Método Sono Militar. Explore nossas aulas.
           </p>
         </div>
