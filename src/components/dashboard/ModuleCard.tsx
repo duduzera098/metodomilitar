@@ -30,7 +30,7 @@ export function ModuleCard({ module }: ModuleCardProps) {
 
       <CardContent className="relative z-10 mt-auto flex flex-col justify-end p-6 text-white space-y-4">
         <Button className="mt-4 w-full bg-primary py-6 text-lg font-bold text-primary-foreground transition-all hover:bg-primary/90 group-hover:scale-105">
-          Acessar Módulo
+          {module.title}
           <ArrowRight className="ml-2 h-5 w-5" />
         </Button>
       </CardContent>
