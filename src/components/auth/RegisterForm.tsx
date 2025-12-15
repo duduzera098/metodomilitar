@@ -63,8 +63,8 @@ export function RegisterForm() {
   return (
     <div className="space-y-6">
        <div className="text-center">
-        <h2 className="text-2xl font-bold tracking-tight text-foreground">Acesse sua conta</h2>
-        <p className="text-muted-foreground">Bem-vindo de volta!</p>
+        <h2 className="text-2xl font-bold tracking-tight text-foreground">Crie sua conta</h2>
+        <p className="text-muted-foreground">Cadastre-se para acessar o MÉTODO SONO MILITAR</p>
       </div>
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
