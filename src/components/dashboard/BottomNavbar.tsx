@@ -38,7 +38,7 @@ export function BottomNavbar() {
               </div>
               <span
                 className={`mt-1 text-xs font-medium transition-colors duration-200 ${
-                  isActive ? 'text-white' : 'text-[#9A9A9A]'
+                  isActive ? 'text-[hsl(var(--primary))]' : 'text-[#9A9A9A]'
                 }`}
               >
                 {item.label}
