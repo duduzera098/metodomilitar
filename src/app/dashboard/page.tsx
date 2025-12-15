@@ -29,7 +29,6 @@ export default function DashboardPage() {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <DashboardHeader />
       <main className="container mx-auto px-4 py-12 sm:px-6 lg:px-8 pb-20">
         <div className="mb-12 text-center">
           <h1 className="text-xl font-extrabold tracking-tight sm:text-2xl lg:text-3xl font-headline">
@@ -46,11 +45,12 @@ export default function DashboardPage() {
           ))}
         </div>
       </main>
-      <footer className="py-12 pb-24 md:pb-12">
+      <footer className="py-12 pb-32">
         <div className="text-center text-muted-foreground">
           © {new Date().getFullYear()} Método Sono Militar. Todos os direitos reservados.
         </div>
       </footer>
+      <DashboardHeader />
       <BottomNavbar />
     </div>
   );
