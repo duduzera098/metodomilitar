@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 220 40% 5%;
+    --background: 0 0% 0%;
     --foreground: 215 50% 11%;
     --card: 0 0% 100%;
     --card-foreground: 215 50% 11%;
@@ -31,7 +31,7 @@
     --radius: 0.5rem;
   }
   .dark {
-    --background: 220 40% 5%;
+    --background: 0 0% 0%;
     --foreground: 70 10% 87%;
     --card: 217 39% 17%;
     --card-foreground: 70 10% 87%;
