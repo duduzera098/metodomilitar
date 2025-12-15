@@ -31,7 +31,7 @@
     --radius: 0.5rem;
   }
   .dark {
-    --background: 215 50% 11%;
+    --background: 0 0% 0%;
     --foreground: 70 10% 87%;
     --card: 217 39% 17%;
     --card-foreground: 70 10% 87%;
