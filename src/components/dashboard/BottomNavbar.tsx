@@ -16,7 +16,7 @@ export function BottomNavbar() {
 
   return (
     <nav className="fixed bottom-0 left-0 right-0 z-40 h-16 w-full border-t border-[#1A1A1A] bg-[#0B0B0B]">
-      <div className="mx-auto flex h-full max-w-md items-center justify-around">
+      <div className="mx-auto flex h-full max-w-md items-center justify-evenly">
         {navItems.map((item) => {
           const isActive = pathname === item.href;
           return (
