@@ -8,7 +8,7 @@ export type Module = {
 export const modules: Module[] = [
   {
     id: 'module-1',
-    title: 'Módulo 1: Fundamentos Essenciais',
+    title: 'Aula 1: Ebook - O Código Do Sono',
     subtitle: 'O alicerce da sua jornada',
     description: 'Domine os conceitos básicos e prepare-se para construir uma base sólida de conhecimento que impulsionará seu sucesso.',
   },
