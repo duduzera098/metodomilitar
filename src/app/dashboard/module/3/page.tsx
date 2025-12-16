@@ -52,7 +52,7 @@ export default function ModuleThreePage() {
             <div className="flex flex-col gap-8">
               <VideoCard title="Vídeo 1 — Respiração guiada para relaxamento" videoId="HEHFpI42Mjc" />
               <VideoCard title="Vídeo 2 — Relaxamento muscular progressivo" videoId="HmUE_MCnk24" />
-              <VideoCard title="Vídeo 3 — Técnica de desligamento mental" />
+              <VideoCard title="Vídeo 3 — Técnica de desligamento mental" videoId="M75eDkl29Pk" />
             </div>
           </div>
 
