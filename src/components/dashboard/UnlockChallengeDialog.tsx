@@ -3,6 +3,8 @@
 import {
   AlertDialog,
   AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -21,6 +23,11 @@ export function UnlockChallengeDialog({ isOpen, onOpenChange, userName }: Unlock
   return (
     <AlertDialog open={isOpen} onOpenChange={onOpenChange}>
       <AlertDialogContent className="w-screen h-screen max-w-none max-h-none rounded-none bg-black text-white p-0 overflow-hidden border-0">
+        <AlertDialogTitle className="sr-only">Desbloquear Desafio de 7 Dias</AlertDialogTitle>
+        <AlertDialogDescription className="sr-only">
+          Uma oferta especial para desbloquear o módulo do Desafio de 7 Dias e transformar suas noites de sono.
+        </AlertDialogDescription>
+
         {placeholder && (
           <Image
             src={placeholder.imageUrl}
