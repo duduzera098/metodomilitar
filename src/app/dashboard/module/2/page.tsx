@@ -52,7 +52,7 @@ export default function ModuleTwoPage() {
             <div className="flex flex-col gap-8">
               <VideoCard title="Vídeo 1 — Introdução aos ciclos do sono" videoId="RqLWkYz8j18" />
               <VideoCard title="Vídeo 2 — O papel da melatonina" videoId="0FVaGM8LjkM" />
-              <VideoCard title="Vídeo 3 — Arquitetura do Sono REM e NREM" />
+              <VideoCard title="Vídeo 3 — Arquitetura do Sono REM e NREM" videoId="IIvm1FjAYog" />
             </div>
           </div>
 
