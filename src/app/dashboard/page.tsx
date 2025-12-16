@@ -38,9 +38,11 @@ export default function DashboardPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 xl:gap-12">
+        <div className="grid grid-cols-1 justify-items-center gap-8 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-10">
           {modules.map((module, index) => (
-            <ModuleCard key={module.id} module={module} index={index} />
+            <div key={module.id} className="w-full max-w-sm">
+              <ModuleCard module={module} index={index} />
+            </div>
           ))}
         </div>
       </main>
