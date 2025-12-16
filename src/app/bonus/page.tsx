@@ -3,7 +3,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { ArrowRight, FileText, Headphones } from 'lucide-react';
+import { ArrowRight, FileText, Headphones, Gift } from 'lucide-react';
 import Link from 'next/link';
 
 const bonusContent = [
@@ -28,6 +28,11 @@ export default function BonusPage() {
         
         {/* Cabeçalho */}
         <div className="mb-12 text-center">
+            <div className="flex justify-center items-center mb-4">
+                <div className="p-3 bg-yellow-400/10 rounded-full border border-yellow-400/20">
+                    <Gift className="h-8 w-8 text-yellow-400" />
+                </div>
+            </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white">
             BÔNUS
           </h1>
