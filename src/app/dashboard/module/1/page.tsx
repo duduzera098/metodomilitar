@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Download, CheckCircle } from 'lucide-react';
@@ -30,10 +31,12 @@ export default function ModuleOnePage() {
                     sizes="(max-width: 768px) 80vw, 30vw"
                   />
                 </div>
-                <Button className="w-full bg-yellow-400 text-black font-bold text-lg py-6 mt-auto rounded-lg shadow-lg shadow-yellow-400/20 transition-transform duration-200 ease-in-out hover:scale-[1.02] hover:bg-yellow-300">
-                  <Download className="mr-3 h-5 w-5" />
-                  Baixar agora
-                </Button>
+                <Link href="https://heyzine.com/flip-book/910b9a0b14.html" target="_blank" rel="noopener noreferrer" className="mt-auto">
+                    <Button className="w-full bg-yellow-400 text-black font-bold text-lg py-6 rounded-lg shadow-lg shadow-yellow-400/20 transition-transform duration-200 ease-in-out hover:scale-[1.02] hover:bg-yellow-300">
+                    <Download className="mr-3 h-5 w-5" />
+                    Baixar agora
+                    </Button>
+                </Link>
               </CardContent>
             </Card>
           </div>
