@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { useAuth } from "@/hooks/useAuth";
 import { ModuleCard } from "@/components/dashboard/ModuleCard";
 import { modules } from "@/lib/data";
@@ -30,11 +31,8 @@ export default function DashboardPage() {
     }
   }, [user]);
 
-  const handleModuleClick = (index: number) => {
-    if (index === 4) { // 5º módulo
-      setIsUnlockDialogOpen(true);
-    }
-    // Adicionar navegação para outros módulos aqui se necessário
+  const handleUnlockClick = () => {
+    setIsUnlockDialogOpen(true);
   };
 
   return (
@@ -51,8 +49,12 @@ export default function DashboardPage() {
 
         <div className="grid grid-cols-2 justify-items-center gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 xl:gap-6">
           {modules.map((module, index) => (
-            <div key={module.id} className="w-full" onClick={() => handleModuleClick(index)}>
-              <ModuleCard module={module} index={index} />
+            <div key={module.id} className="w-full">
+              <ModuleCard 
+                module={module} 
+                index={index}
+                onUnlockClick={handleUnlockClick}
+              />
             </div>
           ))}
         </div>
