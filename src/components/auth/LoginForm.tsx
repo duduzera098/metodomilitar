@@ -25,8 +25,8 @@ const formSchema = z.object({
   password: z.string().min(6, { message: "A senha deve ter no mínimo 6 caracteres." }),
 });
 
-const validEmail = "aluno@email.com";
-const validPassword = "aluno123";
+const validEmail = "metodomilitar@gmail.com";
+const validPassword = "dormirbem2026";
 
 export function LoginForm() {
   const [isLoading, setIsLoading] = useState(false);
@@ -61,7 +61,7 @@ export function LoginForm() {
     } catch (error: any) {
       // This error might happen if the user doesn't exist in Firebase Auth
       console.error(error);
-      if (error.code === 'auth/user-not-found' || error.code === 'auth/wrong-password') {
+      if (error.code === 'auth/user-not-found' || error.code === 'auth/wrong-password' || error.code === 'auth/invalid-credential') {
          toast({
           title: "Erro de configuração",
           description: "O usuário de acesso padrão não está configurado. Por favor, contate o suporte.",
