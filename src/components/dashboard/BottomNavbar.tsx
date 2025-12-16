@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 
 const navItems = [
   { href: '/dashboard', label: 'Principal', icon: Moon },
-  { href: '#', label: 'Bônus', icon: Gift },
+  { href: '/bonus', label: 'Bônus', icon: Gift },
   { href: '#', label: 'Comunidade', icon: MessageSquare },
   { href: '#', label: 'Configurações', icon: Settings },
 ];

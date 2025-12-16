@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
 import { Logo } from '@/components/shared/Logo';
+import { BottomNavbar } from '@/components/dashboard/BottomNavbar';
 
 export default function ModuleLayout({ children }: { children: ReactNode }) {
   return (
@@ -20,9 +21,10 @@ export default function ModuleLayout({ children }: { children: ReactNode }) {
           </div>
         </div>
       </header>
-      <main>
+      <main className="pb-24">
         {children}
       </main>
+      <BottomNavbar />
     </div>
   );
 }
