@@ -96,12 +96,6 @@ export function LoginForm() {
           </Button>
         </form>
       </Form>
-      <p className="text-center text-sm text-muted-foreground">
-        Não tem uma conta?{" "}
-        <Link href="/register" className="font-semibold text-primary hover:underline">
-          Crie uma agora
-        </Link>
-      </p>
     </div>
   );
 }
