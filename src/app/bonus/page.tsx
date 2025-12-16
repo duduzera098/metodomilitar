@@ -17,7 +17,7 @@ const bonusContent = [
         icon: CheckSquare,
         title: 'Bônus 2 — Checklist Diário Do Sono Profundo',
         description: 'Uma lista de verificação diária para garantir que você siga os rituais que levam a um sono de qualidade.',
-        link: '#',
+        link: 'https://www.notion.so/Checklist-Di-rio-do-Sono-9750a99cf05b46aca3f2f5592613b817',
     }
 ]
 
