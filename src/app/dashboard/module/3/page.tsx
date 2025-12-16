@@ -3,13 +3,26 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { PlayCircle } from 'lucide-react';
 
-const VideoCard = ({ title }: { title: string }) => (
+const VideoCard = ({ title, videoId }: { title: string; videoId?: string }) => (
   <div>
     <Card className="bg-stone-950/50 border-white/10 shadow-lg rounded-2xl overflow-hidden">
       <CardContent className="p-0">
-        <div className="aspect-video w-full bg-stone-900 flex items-center justify-center relative group">
-          <PlayCircle className="h-20 w-20 text-white/50 group-hover:text-white/80 transition-colors" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+        <div className="aspect-video w-full bg-stone-900">
+          {videoId ? (
+            <iframe
+              src={`https://www.youtube.com/embed/${videoId}`}
+              title={title}
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+              className="w-full h-full"
+            ></iframe>
+          ) : (
+            <div className="flex items-center justify-center h-full relative group">
+              <PlayCircle className="h-20 w-20 text-white/50 group-hover:text-white/80 transition-colors" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+            </div>
+          )}
         </div>
       </CardContent>
     </Card>
@@ -37,7 +50,7 @@ export default function ModuleThreePage() {
           {/* Coluna Esquerda (Vídeos) */}
           <div className="lg:col-span-2">
             <div className="flex flex-col gap-8">
-              <VideoCard title="Vídeo 1 — Respiração guiada para relaxamento" />
+              <VideoCard title="Vídeo 1 — Respiração guiada para relaxamento" videoId="HEHFpI42Mjc" />
               <VideoCard title="Vídeo 2 — Relaxamento muscular progressivo" />
               <VideoCard title="Vídeo 3 — Técnica de desligamento mental" />
             </div>
