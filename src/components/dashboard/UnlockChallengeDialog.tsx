@@ -8,7 +8,7 @@ import {
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { CheckCircle, Lock, X } from "lucide-react";
+import { CheckCircle, ArrowRight, X } from "lucide-react";
 import Image from "next/image";
 
 interface UnlockChallengeDialogProps {
@@ -36,7 +36,7 @@ export function UnlockChallengeDialog({ isOpen, onOpenChange, userName }: Unlock
             className="object-cover"
           />
         )}
-        <div className="absolute inset-0 bg-black/70 backdrop-blur-md" />
+        <div className="absolute inset-0 bg-black/70 backdrop-blur-sm" />
         
         <Button 
           variant="ghost" 
@@ -70,8 +70,8 @@ export function UnlockChallengeDialog({ isOpen, onOpenChange, userName }: Unlock
           <p className="text-xs sm:text-sm text-neutral-400 italic">Milhares já passaram por esse desafio. E funcionou.</p>
 
           <Button className="w-full max-w-sm bg-yellow-400 text-black font-bold text-lg py-6 rounded-lg shadow-lg shadow-yellow-400/20 transition-transform duration-200 ease-in-out hover:scale-105 hover:bg-yellow-300">
-              <Lock className="h-5 w-5 mr-2" />
-              Desbloqueie agora e comece sua primeira noite perfeita
+              Clique para desbloquear
+              <ArrowRight className="h-5 w-5 ml-2" />
           </Button>
           
           <p className="text-xs text-neutral-500">Acesso exclusivo para membros com upgrade.</p>
