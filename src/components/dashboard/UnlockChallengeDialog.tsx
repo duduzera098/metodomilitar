@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { CheckCircle, ArrowRight, X } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 interface UnlockChallengeDialogProps {
   isOpen: boolean;
@@ -69,10 +70,12 @@ export function UnlockChallengeDialog({ isOpen, onOpenChange, userName }: Unlock
           
           <p className="text-xs sm:text-sm text-neutral-400 italic">Milhares já passaram por esse desafio. E funcionou.</p>
 
-          <Button className="w-full max-w-sm bg-yellow-400 text-black font-bold text-lg py-6 rounded-lg shadow-lg shadow-yellow-400/20 transition-transform duration-200 ease-in-out hover:scale-105 hover:bg-yellow-300">
-              Clique para desbloquear
-              <ArrowRight className="h-5 w-5 ml-2" />
-          </Button>
+          <Link href="https://pay.cakto.com.br/32swn5d_577400" target="_blank" rel="noopener noreferrer" className="w-full max-w-sm">
+            <Button className="w-full bg-yellow-400 text-black font-bold text-lg py-6 rounded-lg shadow-lg shadow-yellow-400/20 transition-transform duration-200 ease-in-out hover:scale-105 hover:bg-yellow-300">
+                Clique para desbloquear
+                <ArrowRight className="h-5 w-5 ml-2" />
+            </Button>
+          </Link>
           
           <p className="text-xs text-neutral-500">Acesso exclusivo para membros com upgrade.</p>
         </div>
