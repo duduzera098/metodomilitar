@@ -34,22 +34,22 @@ export function ModuleCard({ module, index }: ModuleCardProps) {
         </div>
 
         {/* Conteúdo Central: Cadeado, Botão e Badge */}
-        <div className="relative z-10 flex flex-col items-center justify-center space-y-6 text-center text-white">
+        <div className="relative z-10 flex flex-col items-center justify-center space-y-4 text-center text-white px-4">
           {/* Badge CTRL */}
-          <div className="absolute -top-28 -right-16 rounded-md border border-gray-600 bg-gray-800/50 px-2 py-1 text-xs font-mono text-gray-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+          <div className="absolute -top-20 right-0 rounded-md border border-gray-600 bg-gray-800/50 px-2 py-1 text-xs font-mono text-gray-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
             CTRL
           </div>
 
           {/* Ícone de Cadeado */}
           <div className="relative animate-pulse">
             <Lock
-              className="h-20 w-20 text-yellow-400 drop-shadow-[0_0_8px_rgba(250,204,21,0.5)]"
+              className="h-14 w-14 text-yellow-400 drop-shadow-[0_0_8px_rgba(250,204,21,0.5)]"
               strokeWidth={1.5}
             />
           </div>
 
           {/* Botão de Desbloqueio */}
-          <Button className="w-full bg-yellow-400 py-6 text-lg font-bold text-black transition-all hover:bg-yellow-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.4)] group-hover:scale-105">
+          <Button className="w-full bg-yellow-400 py-3 text-base font-bold text-black transition-all hover:bg-yellow-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.4)] group-hover:scale-105">
             Clique para desbloquear
           </Button>
         </div>
@@ -74,8 +74,8 @@ export function ModuleCard({ module, index }: ModuleCardProps) {
         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent" />
       </div>
 
-      <CardContent className="relative z-10 mt-auto flex flex-col justify-end p-6 text-white space-y-4">
-        <Button className="mt-4 w-full bg-primary py-6 text-lg font-bold text-primary-foreground transition-all hover:bg-primary/90 group-hover:scale-105">
+      <CardContent className="relative z-10 mt-auto flex flex-col justify-end p-4 text-white space-y-2">
+        <Button className="mt-2 w-full bg-primary py-3 text-base font-bold text-primary-foreground transition-all hover:bg-primary/90 group-hover:scale-105">
           Aula {String(index + 1).padStart(2, '0')}
           <ArrowRight className="ml-2 h-5 w-5" />
         </Button>
