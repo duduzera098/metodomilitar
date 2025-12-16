@@ -11,7 +11,7 @@ const bonusContent = [
         icon: FileText,
         title: 'Bônus 1 — Planilha Semanal Do Sono',
         description: 'Um guia prático para consultar quando você mais precisa de uma noite de sono reparadora.',
-        link: '#',
+        link: 'https://www.notion.so/e5713f50b844490eb4dc7f30ff57bba6?v=f8042abd513a44ba84d2b1af587dfd69',
     },
     {
         icon: CheckSquare,
@@ -58,7 +58,7 @@ export default function BonusPage() {
                         <div className="mb-6">
                             <Badge variant="outline" className="border-yellow-400/50 text-yellow-400">Conteúdo exclusivo</Badge>
                         </div>
-                        <Link href={bonus.link} className="mt-auto">
+                        <Link href={bonus.link} target="_blank" rel="noopener noreferrer" className="mt-auto">
                             <Button className="w-full bg-yellow-400 text-black font-bold text-lg py-5 rounded-lg shadow-lg shadow-yellow-400/20 transition-transform duration-200 ease-in-out hover:scale-105 hover:bg-yellow-300">
                                 Acessar bônus
                                 <ArrowRight className="ml-2 h-5 w-5" />
