@@ -3,7 +3,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { ArrowRight, FileText, Headphones, Gift } from 'lucide-react';
+import { ArrowRight, FileText, CheckSquare, Gift } from 'lucide-react';
 import Link from 'next/link';
 
 const bonusContent = [
@@ -14,9 +14,9 @@ const bonusContent = [
         link: '#',
     },
     {
-        icon: Headphones,
-        title: 'Bônus 2 — Áudios Guiados para Relaxamento Profundo',
-        description: 'Coleção de áudios para meditação e relaxamento que preparam sua mente e corpo para dormir.',
+        icon: CheckSquare,
+        title: 'Bônus 2 — Checklist Diário Do Sono Profundo',
+        description: 'Uma lista de verificação diária para garantir que você siga os rituais que levam a um sono de qualidade.',
         link: '#',
     }
 ]
