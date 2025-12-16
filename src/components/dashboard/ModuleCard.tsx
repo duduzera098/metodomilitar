@@ -29,7 +29,7 @@ export function ModuleCard({ module, index }: ModuleCardProps) {
               sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
             />
           )}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-blue-950/70 to-black/80 backdrop-blur-lg" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-blue-950/60 to-black/70 backdrop-blur-sm" />
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(255,255,255,0.05)_0%,_transparent_60%)] opacity-50" />
         </div>
 
@@ -43,13 +43,13 @@ export function ModuleCard({ module, index }: ModuleCardProps) {
           {/* Ícone de Cadeado */}
           <div className="relative animate-pulse">
             <Lock
-              className="h-14 w-14 text-yellow-400 drop-shadow-[0_0_8px_rgba(250,204,21,0.5)]"
+              className="h-10 w-10 text-yellow-400 drop-shadow-[0_0_8px_rgba(250,204,21,0.5)]"
               strokeWidth={1.5}
             />
           </div>
 
           {/* Botão de Desbloqueio */}
-          <Button className="w-full bg-yellow-400 py-3 text-base font-bold text-black transition-all hover:bg-yellow-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.4)] group-hover:scale-105">
+          <Button className="w-full max-w-[90%] bg-yellow-400 py-2.5 text-sm font-bold text-black transition-all hover:bg-yellow-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.4)] group-hover:scale-105">
             Clique para desbloquear
           </Button>
         </div>
