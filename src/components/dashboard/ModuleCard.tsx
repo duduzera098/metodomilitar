@@ -42,11 +42,7 @@ export function ModuleCard({ module, index, onUnlockClick }: ModuleCardProps) {
 
           {/* Conteúdo Central: Cadeado, Botão e Badge */}
           <div className="relative z-10 flex flex-col items-center justify-center space-y-3 text-center text-white px-4">
-            {/* Badge CTRL */}
-            <div className="absolute -top-16 right-0 rounded-md border border-gray-600 bg-gray-800/50 px-2 py-1 text-xs font-mono text-gray-400 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-              CTRL
-            </div>
-
+            
             {/* Ícone de Cadeado */}
             <div className="relative">
               <Lock
