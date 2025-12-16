@@ -9,7 +9,7 @@ import Link from 'next/link';
 const bonusContent = [
     {
         icon: FileText,
-        title: 'Bônus 1 — Guia Rápido de Emergência do Sono',
+        title: 'Bônus 1 — Planilha Semanal Do Sono',
         description: 'Um guia prático para consultar quando você mais precisa de uma noite de sono reparadora.',
         link: '#',
     },
