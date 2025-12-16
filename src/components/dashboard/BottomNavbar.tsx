@@ -8,7 +8,7 @@ const navItems = [
   { href: '/dashboard', label: 'Principal', icon: Moon },
   { href: '/bonus', label: 'Bônus', icon: Gift },
   { href: '/community', label: 'Comunidade', icon: Users },
-  { href: '#', label: 'Configurações', icon: Settings },
+  { href: '/settings', label: 'Configurações', icon: Settings },
 ];
 
 export function BottomNavbar() {
