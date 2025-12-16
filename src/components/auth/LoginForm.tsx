@@ -25,6 +25,9 @@ const formSchema = z.object({
   password: z.string().min(6, { message: "A senha deve ter no mínimo 6 caracteres." }),
 });
 
+const validEmail = "aluno@email.com";
+const validPassword = "aluno123";
+
 export function LoginForm() {
   const [isLoading, setIsLoading] = useState(false);
   const router = useRouter();
@@ -40,16 +43,37 @@ export function LoginForm() {
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsLoading(true);
-    try {
-      await signInWithEmailAndPassword(auth, values.email, values.password);
-      router.push("/dashboard");
-    } catch (error: any) {
-      console.error(error);
+    
+    if (values.email !== validEmail || values.password !== validPassword) {
       toast({
         title: "Erro de autenticação",
         description: "Email ou senha inválidos. Por favor, tente novamente.",
         variant: "destructive",
       });
+      setIsLoading(false);
+      return;
+    }
+
+    try {
+      // Use the hardcoded credentials to sign in silently
+      await signInWithEmailAndPassword(auth, validEmail, validPassword);
+      router.push("/dashboard");
+    } catch (error: any) {
+      // This error might happen if the user doesn't exist in Firebase Auth
+      console.error(error);
+      if (error.code === 'auth/user-not-found' || error.code === 'auth/wrong-password') {
+         toast({
+          title: "Erro de configuração",
+          description: "O usuário de acesso padrão não está configurado. Por favor, contate o suporte.",
+          variant: "destructive",
+        });
+      } else {
+        toast({
+          title: "Erro de autenticação",
+          description: "Não foi possível fazer login. Verifique sua conexão.",
+          variant: "destructive",
+        });
+      }
     } finally {
       setIsLoading(false);
     }
