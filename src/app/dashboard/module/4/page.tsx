@@ -53,7 +53,7 @@ export default function ModuleFourPage() {
             <div className="flex flex-col gap-8">
               <VideoCard title="Vídeo 1 — Rotina noturna ideal (checklist prático)" videoId="r1KnWmgcYi0" />
               <VideoCard title="Vídeo 2 — O que evitar antes de dormir" videoId="Rgdo3eJo_7g" />
-              <VideoCard title="Vídeo 3 — Ambiente perfeito para induzir o sono" />
+              <VideoCard title="Vídeo 3 — Ambiente perfeito para induzir o sono" videoId="XR4-0XX6mvo" />
             </div>
           </div>
 
