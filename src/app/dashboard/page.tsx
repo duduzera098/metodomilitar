@@ -5,11 +5,13 @@ import { useAuth } from "@/hooks/useAuth";
 import { ModuleCard } from "@/components/dashboard/ModuleCard";
 import { modules } from "@/lib/data";
 import { BottomNavbar } from "@/components/dashboard/BottomNavbar";
+import { UnlockChallengeDialog } from "@/components/dashboard/UnlockChallengeDialog";
 
 export default function DashboardPage() {
   const { user } = useAuth();
   const [greeting, setGreeting] = useState("");
   const [userName, setUserName] = useState("");
+  const [isUnlockDialogOpen, setIsUnlockDialogOpen] = useState(false);
 
   useEffect(() => {
     const currentHour = new Date().getHours();
@@ -21,10 +23,19 @@ export default function DashboardPage() {
       setGreeting("Boa noite");
     }
 
-    if (user?.email) {
+    if (user?.displayName) {
+      setUserName(user.displayName.split(' ')[0]);
+    } else if (user?.email) {
       setUserName(user.email.split('@')[0]);
     }
   }, [user]);
+
+  const handleModuleClick = (index: number) => {
+    if (index === 4) { // 5º módulo
+      setIsUnlockDialogOpen(true);
+    }
+    // Adicionar navegação para outros módulos aqui se necessário
+  };
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -40,7 +51,7 @@ export default function DashboardPage() {
 
         <div className="grid grid-cols-2 justify-items-center gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 xl:gap-6">
           {modules.map((module, index) => (
-            <div key={module.id} className="w-full">
+            <div key={module.id} className="w-full" onClick={() => handleModuleClick(index)}>
               <ModuleCard module={module} index={index} />
             </div>
           ))}
@@ -52,6 +63,11 @@ export default function DashboardPage() {
         </div>
       </footer>
       <BottomNavbar />
+      <UnlockChallengeDialog 
+        isOpen={isUnlockDialogOpen}
+        onOpenChange={setIsUnlockDialogOpen}
+        userName={userName}
+      />
     </div>
   );
 }
