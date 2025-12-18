@@ -58,8 +58,8 @@ export function LoginForm() {
       await signInWithEmailAndPassword(auth, validEmail, validPassword);
       router.push("/dashboard");
     } catch (error: any) {
-      console.error("Firebase Auth Error:", error.code);
-      if (error.code === 'auth/user-not-found' || error.code === 'auth/wrong-password' || error.code === 'auth/invalid-credential') {
+      console.error("Firebase Auth Error:", error);
+      if (error.code === 'auth/user-not-found' || error.code === 'auth/wrong-password' || error.code === 'auth/invalid-credential' || error.code === 'auth/invalid-email') {
          toast({
           title: "Usuário padrão não encontrado",
           description: "O usuário de acesso ainda não foi criado no Firebase. Siga o passo-a-passo para adicioná-lo.",
