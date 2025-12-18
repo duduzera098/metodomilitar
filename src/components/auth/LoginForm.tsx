@@ -44,10 +44,10 @@ export function LoginForm() {
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsLoading(true);
     
-    if (values.email !== validEmail || values.password !== validPassword) {
+    if (values.email.toLowerCase() !== validEmail || values.password !== validPassword) {
       toast({
-        title: "Erro de autenticação",
-        description: "Email ou senha inválidos. Por favor, tente novamente.",
+        title: "Credenciais inválidas",
+        description: "O e-mail ou a senha estão incorretos. Por favor, tente novamente.",
         variant: "destructive",
       });
       setIsLoading(false);
@@ -55,22 +55,21 @@ export function LoginForm() {
     }
 
     try {
-      // Use the hardcoded credentials to sign in silently
       await signInWithEmailAndPassword(auth, validEmail, validPassword);
       router.push("/dashboard");
     } catch (error: any) {
-      // This error might happen if the user doesn't exist in Firebase Auth
-      console.error(error);
+      console.error("Firebase Auth Error:", error.code);
       if (error.code === 'auth/user-not-found' || error.code === 'auth/wrong-password' || error.code === 'auth/invalid-credential') {
          toast({
-          title: "Erro de configuração",
-          description: "O usuário de acesso padrão não está configurado. Por favor, contate o suporte.",
+          title: "Usuário padrão não encontrado",
+          description: "O usuário de acesso ainda não foi criado no Firebase. Siga o passo-a-passo para adicioná-lo.",
           variant: "destructive",
+          duration: 9000,
         });
       } else {
         toast({
           title: "Erro de autenticação",
-          description: "Não foi possível fazer login. Verifique sua conexão.",
+          description: "Não foi possível fazer login. Verifique sua conexão ou as configurações do Firebase.",
           variant: "destructive",
         });
       }
